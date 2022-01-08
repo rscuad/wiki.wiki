@@ -1,0 +1,1 @@
+Berikut publikasi yang telah dilakukan alumni R-SCUAD
