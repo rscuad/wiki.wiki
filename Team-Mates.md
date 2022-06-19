@@ -30,5 +30,5 @@ Berikut adalah daftar anggota team yang memperkuat R-SCUAD setiap tahunnya.
 ### 2021
 > Pada tahun 2021, diketuai oleh <a href="https://github.com/danmirror">Danu Andrean</a> , dengan anggota : <a href="https://github.com/arif-maulana">M. Arif Maulana</a>, <a href="https://github.com/yenny-rose">Yenny Rahmawati</a>, Ahmad Fajri,<a href="https://github.com/drunkenbib">Vivy Fauziah</a>,<a href="https://github.com/alimmiftahul">Miftahul alim</a> ,<a href="https://github.com/rudiansyah">Rudiansyah</a>  dan <a href="https://github.com/hamdandih">Hamdandih</a>.
 
-### 2021
+### 2022
 > Pada tahun 2022, diketuai oleh <a href="https://github.com/alimmiftahul">Miftahul alim</a> , dengan anggota : <a href="https://github.com/drunkenbib">Vivi Fauziah</a>,<a href="https://github.com/rudiansyah"> Ahmad Rudiansyah</a>, <a href="https://github.com/hamdandih"> Ham Dandih</a>, Fadli, Nur Ramdhani, Fendi dan sony.
