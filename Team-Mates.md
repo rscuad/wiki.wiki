@@ -28,7 +28,10 @@ Berikut adalah daftar anggota team yang memperkuat R-SCUAD setiap tahunnya.
 > Pada tahun 2020, diketuai oleh Muhammad Annas, dengan anggota :  Bahrul Mizan, Muhammad Irsyad, Ibnu Fauzi, Danu Andrean, M. Arif Maulana, Yenny Rahmawati, Ahmad Fajri dan Tosan aji Bayusuta.
 
 ### 2021
-> Pada tahun 2021, diketuai oleh <a href="https://github.com/danmirror">Danu Andrean</a> , dengan anggota : <a href="https://github.com/arif-maulana">M. Arif Maulana</a>, <a href="https://github.com/yenny-rose">Yenny Rahmawati</a>, Ahmad Fajri,<a href="https://github.com/drunkenbib">Vivy Fauziah</a>,<a href="https://github.com/alimmiftahul">Miftahul alim</a> ,<a href="https://github.com/rudiansyah">Rudiansyah</a>  dan <a href="https://github.com/hamdandih">Hamdandih</a>.
+> Pada tahun 2021, diketuai oleh <a href="https://github.com/danmirror">Danu Andrean</a> , dengan anggota : <a href="https://github.com/arif-maulana">M. Arif Maulana</a>, <a href="https://github.com/yenny-rose">Yenny Rahmawati</a>, Ahmad Fajri,<a href="https://github.com/drunkenbib">Vivy Fauziah</a>,<a href="https://github.com/alimmiftahul">Miftahul alim</a> ,<a href="https://github.com/rudiansyah">Rudiansyah</a>  dan <a href="https://github.com/dansecret">Hamdandih</a>.
 
 ### 2022
-> Pada tahun 2022, diketuai oleh <a href="https://github.com/alimmiftahul">Miftahul alim</a> , dengan anggota : <a href="https://github.com/drunkenbib">Vivi Fauziah</a>,<a href="https://github.com/rudiansyah"> Ahmad Rudiansyah</a>, <a href="https://github.com/hamdandih"> Ham Dandih</a>, Fadli, Nur Ramdhani, Fendi dan sony.
+> Pada tahun 2022, diketuai oleh <a href="https://github.com/alimmiftahul">Miftahul alim</a> , dengan anggota : <a href="https://github.com/drunkenbib">Vivi Fauziah</a>,<a href="https://github.com/rudiansyah"> Ahmad Rudiansyah</a>, <a href="https://github.com/dansecret"> HamDandih</a>, Fadli, Nur Ramdhani, Fendi dan sony.
+
+### 2023
+> Pada tahun 2023, diketuai oleh <a href="https://github.com/rudiansyah">Ahmad Rudyansyah</a> , dengan anggota : <a href="https://github.com/dansecret">Hamdandih</a>,<a href="https://github.com/fadliyusuf"> Fadli Yusuf</a>, Nur Ramdhani,hasna,riandra,dika,sirly,dian.
