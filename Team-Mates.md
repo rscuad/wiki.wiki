@@ -34,4 +34,4 @@ Berikut adalah daftar anggota team yang memperkuat R-SCUAD setiap tahunnya.
 > Pada tahun 2022, diketuai oleh <a href="https://github.com/alimmiftahul">Miftahul alim</a> , dengan anggota : <a href="https://github.com/drunkenbib">Vivi Fauziah</a>,<a href="https://github.com/rudiansyah"> Ahmad Rudiansyah</a>, <a href="https://github.com/dansecret"> HamDandih</a>, Fadli, Nur Ramdhani, Fendi dan sony.
 
 ### 2023
-> Pada tahun 2023, diketuai oleh <a href="https://github.com/rudiansyah">Ahmad Rudyansyah</a> , dengan anggota : <a href="https://github.com/dansecret">Hamdandih</a>,<a href="https://github.com/fadliyusuf"> Fadli Yusuf</a>, Nur Ramdhani,hasna,riandra,dika,sirly,dian.
+> Pada tahun 2023, diketuai oleh <a href="https://github.com/rudiansyah">Ahmad Rudyansyah</a> , dengan anggota : <a href="https://github.com/dansecret">Hamdandih</a>,<a href="https://github.com/fadliyusuf"> Fadli Yusuf</a>, Nur Ramdhani,hasna,riandra,dika,sirly dan dian.
