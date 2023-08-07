@@ -2,7 +2,7 @@
 
 Tim ini terbentuk pada tahun 2011 dengan nama footbolista sampai tahun 2012 dengan awal mula diketuai oleh **Wahono Cipta Rahayu**. Pada tahun 2013 nama tim berubah menjadi RSCUAD pada awal 2015 robot mulai mempunyai nama masing masing yaitu **Ahmad, Dahlan dan Darwis**<br> 
 
-Hingga saat ini R-SCUAD sudah memiliki 5 Robot, 4 robot menggunakan frameword darwin op2 dan 1 robot lainnya menggukan framework op3.
+Hingga saat ini R-SCUAD sudah memiliki 7 Robot, 5 robot menggunakan frameword darwin op2 dan 2 robot lainnya menggukan framework op3.
 
 Sejak awal terbentuk hingga sekarang R-SCUAD telah mencatat banyak prestasi, baik di tingkat Regional, Nasional maupun Internasional. Beberapa event yang rutin diikuti antara lain, Kontes Robot Indonesia dan FIRA RoboworldCup. <br><br> 
 
